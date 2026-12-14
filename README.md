@@ -1,3 +1,4 @@
+
 # Surrogate Models for Forward Simulation and Inverse Parameter Identification Using Numerical CPT Data
 
 Code for the paper: *Surrogate models for forward simulation and inverse parameter identification using numerical cone penetration test data.*
@@ -8,7 +9,7 @@ PCE surrogate models (built with [UQPyLab](https://www.uqlab.com/)) are trained 
 
 ## Structure
 
-```
+```text
 ├── data/               - simulation database (not tracked)
 ├── graphics/           - output figures
 ├── models/             - saved PCE models
@@ -38,7 +39,25 @@ Place the simulation database in `data/` before running the notebooks.
 
 ## Citation
 
-> [to be added upon publication]
+If you use this code in your research, please cite:
+
+> Felić, H., Wijaya, A. E., Melito, G. M., Schweiger, H. F., & Tschuchnigg, F. (2027). Surrogate models for forward simulation and inverse parameter identification using numerical cone penetration test data. *Computers and Geotechnics, 203*, 108749. https://doi.org/10.1016/j.compgeo.2026.108749
+
+**BibTeX:**
+
+```bibtex
+@article{FELIC2027108749,
+  title   = {Surrogate models for forward simulation and inverse parameter identification using numerical cone penetration test data},
+  author  = {Felić, Haris and Wijaya, Andreas Erdian and Melito, Gian Marco and Schweiger, Helmut F. and Tschuchnigg, Franz},
+  journal = {Computers and Geotechnics},
+  volume  = {203},
+  pages   = {108749},
+  year    = {2027},
+  issn    = {0266-352X},
+  doi     = {10.1016/j.compgeo.2026.108749},
+  url     = {https://www.sciencedirect.com/science/article/pii/S0266352X26008554}
+}
+```
 
 ## License
 
